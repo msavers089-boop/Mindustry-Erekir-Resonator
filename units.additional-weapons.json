@@ -1,0 +1,116 @@
+{
+  "name": "Erekir Resonator - Heavy Unit Weapons Rework",
+  "unit": {
+    "vanquish": {
+      "speed": 0.9
+    },
+    "conquer": {
+      "speed": 0.13
+    },
+    "quell": {
+      "speed": 1.5
+    }
+  },
+  "unit.vanquish.weapons.+": {
+    "name": "locus-weapon",
+    "x": 2,
+    "y": -8,
+    "shootY": 4,
+    "reload": 90,
+    "rotate": true,
+    "mirror": false,
+    "top": true,
+    "bullet": {
+      "type": "BasicBulletType",
+      "speed": 30,
+      "damage": 66,
+      "width": 6,
+      "height": 8,
+      "lifetime": 40
+    }
+  },
+  "unit.conquer.weapons.+": {
+    "name": "stell-weapon",
+    "x": 12,
+    "y": -2,
+    "shootY": 4,
+    "reload": 80,
+    "rotate": true,
+    "mirror": false,
+    "top": true,
+    "bullet": {
+      "type": "BasicBulletType",
+      "speed": 30,
+      "damage": 70,
+      "width": 6,
+      "height": 8,
+      "lifetime": 40
+    }
+  },
+  "unit.quell.weapons.+": {
+    "name": "quell-weapon",
+    "x": 0,
+    "y": 10,
+    "shootY": 5,
+    "reload": 111,
+    "rotate": true,
+    "mirror": false,
+    "top": true,
+    "bullet": {
+      "type": "BasicBulletType",
+      "speed": 4.2,
+      "damage": 52,
+      "width": 8,
+      "height": 11,
+      "lifetime": 70,
+      "keepVelocity": false,
+      "collidesAir": false,
+      "fragBullets": 1,
+      "fragRandomSpread": 0,
+      "fragVelocityMin": 1,
+      "fragOffsetMax": 1,
+      "fragBullet": {
+        "type": "BulletType",
+        "speed": 1,
+        "lifetime": 1,
+        "keepVelocity": false,
+        "collidesAir": false,
+        "spawnUnit": "quell-missile"
+      }
+    }
+  },
+  "unit.disrupt.weapons.+": {
+    "name": "quell-weapon",
+    "x": 16,
+    "y": -14,
+    "shootY": 5,
+    "reload": 111,
+    "rotate": true,
+    "mirror": false,
+    "top": true,
+    "recoil": 1.5,
+    "bullet": {
+      "type": "BasicBulletType",
+      "speed": 4.2,
+      "damage": 52,
+      "width": 8,
+      "height": 11,
+      "lifetime": 70,
+      "keepVelocity": false,
+      "collidesAir": false,
+      "fragBullets": 1,
+      "fragRandomSpread": 0,
+      "fragVelocityMin": 1,
+      "fragOffsetMax": 1,
+      "fragBullet": {
+        "type": "BulletType",
+        "speed": 0,
+        "lifetime": 1,
+        "keepVelocity": false,
+        "collidesAir": false,
+        "spawnUnit": "quell-missile",
+        "shootSound": "shootMissileSmall"
+      }
+    }
+  }
+}

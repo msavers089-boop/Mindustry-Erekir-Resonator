@@ -1,0 +1,10 @@
+{
+  "name": "Erekir Resonator - Elude Rework",
+  "unit.elude.health": 900,
+  "unit.elude.armor": 3,
+  "unit.elude.speed": 1.6,
+  "unit.elude.weapons.0.reload": 90,
+  "unit.elude.weapons.0.bullet.damage": 45,
+  "unit.elude.weapons.1.reload": 90,
+  "unit.elude.weapons.1.bullet.damage": 45
+}

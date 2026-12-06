@@ -1,0 +1,37 @@
+{
+  "name": "Erekir Resonator - Disrupt Rear Quell Weapon 2",
+  "unit.disrupt.weapons.+": {
+    "name": "quell-weapon",
+    "x": -14,
+    "y": -14,
+    "shootY": 5,
+    "reload": 111,
+    "rotate": true,
+    "mirror": false,
+    "flipSprite": true,
+    "top": true,
+    "recoil": 1.5,
+    "bullet": {
+      "type": "BasicBulletType",
+      "speed": 4.2,
+      "damage": 52,
+      "width": 8,
+      "height": 11,
+      "lifetime": 70,
+      "keepVelocity": false,
+      "collidesAir": false,
+      "fragBullets": 1,
+      "fragRandomSpread": 0,
+      "fragVelocityMin": 1,
+      "fragOffsetMax": 1,
+      "fragBullet": {
+        "type": "BulletType",
+        "speed": 0,
+        "lifetime": 1,
+        "keepVelocity": false,
+        "collidesAir": false,
+        "spawnUnit": "quell-missile"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Erekir Resonator - Rupture Rework",
+  "block.rupture.health": 1200,
+  "block.rupture.range": 190,
+  "block.rupture.reload": 60,
+  "block.rupture.shootType.damage": 60
+}

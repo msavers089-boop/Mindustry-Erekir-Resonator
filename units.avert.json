@@ -1,0 +1,19 @@
+{
+  "name": "Erekir Resonator - Unit Rework",
+  "unit": {
+    "avert": {
+      "health": 1690,
+      "armor": 5,
+      "speed": 3.2,
+      "weapons": {
+        "0": {
+          "reload": 90,
+          "bullet": {
+            "damage": 60,
+            "range": 60
+          }
+        }
+      }
+    }
+  }
+}

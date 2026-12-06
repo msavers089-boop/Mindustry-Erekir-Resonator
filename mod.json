@@ -1,0 +1,9 @@
+{
+  "name": "Erekir Resonator",
+  "displayName": "Erekir Resonator",
+  "author": "MSAVERS",
+  "description": "This mod improves and modifies the mechanics on the planet Erekir, ranging from unit attacks to entire resource production systems.",
+  "version": "0.7",
+  "minGameVersion": "160.4",
+  "hidden": false
+}
